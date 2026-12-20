@@ -1,0 +1,31 @@
+{
+  "id": "/QR/",
+  "name": "Outlet QR Manager",
+  "short_name": "Outlet QR",
+  "description": "Search, add and manage outlet QR codes.",
+  "start_url": "/QR/",
+  "scope": "/QR/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait",
+  "background_color": "#f4f6fa",
+  "theme_color": "#14213d",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/QR/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/QR/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
